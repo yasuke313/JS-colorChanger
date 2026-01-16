@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Color Changer</title>
+    <style>
+      body {
+        font-family: "Courier New", Courier, monospace;
+      }
+      #box {
+        width: 220px;
+        height: 220px;
+        border: 2px solid black;
+        margin: auto;
+        box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+      }
+      #box {
+        border-radius: 20px;
+        corner-shape: scoop;
+      }
+      button {
+        padding: 20px;
+        margin: 20px;
+        border-radius: 10px;
+        corner-shape: bevel;
+        background-color: lightskyblue;
+        font-family: "Courier New", Courier, monospace;
+        font-weight: bold;
+        font-size: medium;
+        cursor: pointer;
+      }
+     
+      button:active {
+        background-color: deepskyblue;
+      }
+      #btn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      h1 {
+        text-align: center;
+         font-size: 2.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Color Changer</h1>
+    <div id="box"></div>
+    <div id="btn">
+      <button id="colorChanger">Change Color</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
